@@ -1,0 +1,1796 @@
+fileFormatVersion: 2
+guid: 38f1868bf6c5936479f367116c5d61fc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7016674026911150628
+    second: globulo rojo-idle_0
+  - first:
+      213: 9182518257622007790
+    second: globulo rojo-idle_1
+  - first:
+      213: -5154889337725671686
+    second: globulo rojo-idle_2
+  - first:
+      213: 1024976971055856609
+    second: globulo rojo-idle_3
+  - first:
+      213: -3568041119081759159
+    second: globulo rojo-idle_4
+  - first:
+      213: -7765247855490268824
+    second: globulo rojo-idle_5
+  - first:
+      213: -398579747919512931
+    second: globulo rojo-idle_6
+  - first:
+      213: -8340970751506798219
+    second: globulo rojo-idle_7
+  - first:
+      213: -913448574354670570
+    second: globulo rojo-idle_8
+  - first:
+      213: 3549411047426926879
+    second: globulo rojo-idle_9
+  - first:
+      213: -6238584085907229278
+    second: globulo rojo-idle_10
+  - first:
+      213: 8415958381478063700
+    second: globulo rojo-idle_11
+  - first:
+      213: -7995043893753377411
+    second: globulo rojo-idle_12
+  - first:
+      213: 5074816726750543361
+    second: globulo rojo-idle_13
+  - first:
+      213: 7979002281025756529
+    second: globulo rojo-idle_14
+  - first:
+      213: -1684733408141154080
+    second: globulo rojo-idle_15
+  - first:
+      213: -4079693764160029740
+    second: globulo rojo-idle_16
+  - first:
+      213: -4381697744263891517
+    second: globulo rojo-idle_17
+  - first:
+      213: -2853254410180054445
+    second: globulo rojo-idle_18
+  - first:
+      213: -32366699220081618
+    second: globulo rojo-idle_19
+  - first:
+      213: 8628862717863596557
+    second: globulo rojo-idle_20
+  - first:
+      213: 1651330594574613682
+    second: globulo rojo-idle_21
+  - first:
+      213: -5538594159631910027
+    second: globulo rojo-idle_22
+  - first:
+      213: 3047862853378125304
+    second: globulo rojo-idle_23
+  - first:
+      213: -1164701440361656065
+    second: globulo rojo-idle_24
+  - first:
+      213: -2239633529734125652
+    second: globulo rojo-idle_25
+  - first:
+      213: 795915954205744396
+    second: globulo rojo-idle_26
+  - first:
+      213: -2895726645290137020
+    second: globulo rojo-idle_27
+  - first:
+      213: -3194166419546275246
+    second: globulo rojo-idle_28
+  - first:
+      213: 2390326162182550435
+    second: globulo rojo-idle_29
+  - first:
+      213: -5868513055989645617
+    second: globulo rojo-idle_30
+  - first:
+      213: 7276218687896191607
+    second: globulo rojo-idle_31
+  - first:
+      213: 1159396741781492133
+    second: globulo rojo-idle_32
+  - first:
+      213: -1017777473319323909
+    second: globulo rojo-idle_33
+  - first:
+      213: 2813427101837200992
+    second: globulo rojo-idle_34
+  - first:
+      213: -1155882401904064423
+    second: globulo rojo-idle_35
+  - first:
+      213: 3199934314368545954
+    second: globulo rojo-idle_36
+  - first:
+      213: 8443867079459315187
+    second: globulo rojo-idle_37
+  - first:
+      213: 1291257293333495019
+    second: globulo rojo-idle_38
+  - first:
+      213: 1669187503894547173
+    second: globulo rojo-idle_39
+  - first:
+      213: -14984504331901133
+    second: globulo rojo-idle_40
+  - first:
+      213: -5979166907633696513
+    second: globulo rojo-idle_41
+  - first:
+      213: 4705610616238439073
+    second: globulo rojo-idle_42
+  - first:
+      213: 3591396281042885653
+    second: globulo rojo-idle_43
+  - first:
+      213: 6318607210709406833
+    second: globulo rojo-idle_44
+  - first:
+      213: -3922831975027850654
+    second: globulo rojo-idle_45
+  - first:
+      213: -2771200845315396900
+    second: globulo rojo-idle_46
+  - first:
+      213: 3406077773942050042
+    second: globulo rojo-idle_47
+  - first:
+      213: -6460535146932523362
+    second: globulo rojo-idle_48
+  - first:
+      213: -455350010872750683
+    second: globulo rojo-idle_49
+  - first:
+      213: 2950702897391718334
+    second: globulo rojo-idle_50
+  - first:
+      213: -1392308532309680146
+    second: globulo rojo-idle_51
+  - first:
+      213: -6761325804638732283
+    second: globulo rojo-idle_52
+  - first:
+      213: -1573335234797620333
+    second: globulo rojo-idle_53
+  - first:
+      213: 9123599527592529265
+    second: globulo rojo-idle_54
+  - first:
+      213: 6905993026144940312
+    second: globulo rojo-idle_55
+  - first:
+      213: 7898859174568163460
+    second: globulo rojo-idle_56
+  - first:
+      213: 5651099240200865320
+    second: globulo rojo-idle_57
+  - first:
+      213: -1627233855468476494
+    second: globulo rojo-idle_58
+  - first:
+      213: -2590470468177510284
+    second: globulo rojo-idle_59
+  - first:
+      213: -6160690608749669567
+    second: globulo rojo-idle_60
+  - first:
+      213: -4401051615995097744
+    second: globulo rojo-idle_61
+  - first:
+      213: 2160895550987317153
+    second: globulo rojo-idle_62
+  - first:
+      213: -4345844260927944473
+    second: globulo rojo-idle_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 80
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: globulo rojo-idle_0
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1077
+        width: 119
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd40410624cf9e90800000000000000
+      internalID: -7016674026911150628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 1198
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef391944bbde6f70800000000000000
+      internalID: 9182518257622007790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_2
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 1077
+        width: 119
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6a96885772678b0800000000000000
+      internalID: -5154889337725671686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_3
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 1197
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb7db6ef13793e00800000000000000
+      internalID: 1024976971055856609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_4
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1077
+        width: 119
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ef429a185cb7ec0800000000000000
+      internalID: -3568041119081759159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_5
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1197
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86183aca73c4c3490800000000000000
+      internalID: -7765247855490268824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_6
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 1077
+        width: 118
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ab79eb4d5f77af0800000000000000
+      internalID: -398579747919512931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_7
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 1196
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579a38a3b4bee3c80800000000000000
+      internalID: -8340970751506798219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_8
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 1077
+        width: 118
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61cb00d7c57c253f0800000000000000
+      internalID: -913448574354670570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_9
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 1171
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19aab3ca8a024130800000000000000
+      internalID: 3549411047426926879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_10
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1171
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a5381ac3d81c69a0800000000000000
+      internalID: -6238584085907229278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_11
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 1171
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ea87cee8d7bc470800000000000000
+      internalID: 8415958381478063700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_12
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 1169
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d8c2d20f5eb0190800000000000000
+      internalID: -7995043893753377411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_13
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 821
+        width: 117
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e3d2aecee5d6640800000000000000
+      internalID: 5074816726750543361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_14
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 936
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d529ecc4c1bbe60800000000000000
+      internalID: 7979002281025756529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_15
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 821
+        width: 116
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8638234ef9e98e0800000000000000
+      internalID: -1684733408141154080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_16
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 934
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db7ddaf2240267c0800000000000000
+      internalID: -4079693764160029740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_17
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 821
+        width: 116
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c53508ed151133c0800000000000000
+      internalID: -4381697744263891517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_18
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 933
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352b66b2b343768d0800000000000000
+      internalID: -2853254410180054445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_19
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 821
+        width: 115
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e246f6698a20d8ff0800000000000000
+      internalID: -32366699220081618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_20
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 931
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d021fd99ce0efb770800000000000000
+      internalID: 8628862717863596557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_21
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 821
+        width: 114
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bcba583d64bae610800000000000000
+      internalID: 1651330594574613682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_22
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 911
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b3610e4f5f223b0800000000000000
+      internalID: -5538594159631910027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_23
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 910
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd26bbed1f2c4a20800000000000000
+      internalID: 3047862853378125304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_24
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 907
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff09bd9f53626dfe0800000000000000
+      internalID: -1164701440361656065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_25
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 907
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca7a429bb293be0e0800000000000000
+      internalID: -2239633529734125652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_26
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 906
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ddf79e759ab0b00800000000000000
+      internalID: 795915954205744396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_27
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 675
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a09d455ff40d7d0800000000000000
+      internalID: -2895726645290137020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_28
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 565
+        width: 114
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2528679909a0ca3d0800000000000000
+      internalID: -3194166419546275246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_29
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 674
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3b632eaf42c2120800000000000000
+      internalID: 2390326162182550435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_30
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 565
+        width: 113
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcebef1e77ade8ea0800000000000000
+      internalID: -5868513055989645617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_31
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 674
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7728c1878525af460800000000000000
+      internalID: 7276218687896191607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_32
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 565
+        width: 113
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a191a3a131071010800000000000000
+      internalID: 1159396741781492133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_33
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 675
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6386ac7c020e1f0800000000000000
+      internalID: -1017777473319323909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_34
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 565
+        width: 114
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e867efa0d4b0720800000000000000
+      internalID: 2813427101837200992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_35
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 676
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9580260641b75ffe0800000000000000
+      internalID: -1155882401904064423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_36
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 565
+        width: 114
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a435801e43786c20800000000000000
+      internalID: 3199934314368545954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_37
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 649
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd99c90f54ae2570800000000000000
+      internalID: 8443867079459315187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_38
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 649
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec76cabaa77be110800000000000000
+      internalID: 1291257293333495019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_39
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 650
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eac729e0352a2710800000000000000
+      internalID: 1669187503894547173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_40
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 650
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33769263ca3cacff0800000000000000
+      internalID: -14984504331901133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_41
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 651
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff009b1606bb50da0800000000000000
+      internalID: -5979166907633696513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_42
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 421
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aaf2309cefad4140800000000000000
+      internalID: 4705610616238439073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_43
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 309
+        width: 115
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c583bb3e337d130800000000000000
+      internalID: 3591396281042885653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_44
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 422
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1745e8dd7c330b750800000000000000
+      internalID: 6318607210709406833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_45
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 309
+        width: 116
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262cbee4a1d4f89c0800000000000000
+      internalID: -3922831975027850654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_46
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 309
+        width: 117
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdaa6bd7387ba89d0800000000000000
+      internalID: -2771200845315396900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_47
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 309
+        width: 117
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc4b2170b1d44f20800000000000000
+      internalID: 3406077773942050042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_48
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 309
+        width: 118
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e292463819756a0800000000000000
+      internalID: -6460535146932523362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_49
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 397
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad9571e3954ea9f0800000000000000
+      internalID: -455350010872750683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_50
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 398
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebfcfb4d6a003f820800000000000000
+      internalID: 2950702897391718334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_51
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 399
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef9fe144c68dace0800000000000000
+      internalID: -1392308532309680146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_52
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 401
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50083d3f002fa22a0800000000000000
+      internalID: -6761325804638732283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_53
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 401
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393384990f36a2ae0800000000000000
+      internalID: -1573335234797620333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_54
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 53
+        width: 118
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d03137e698d9e70800000000000000
+      internalID: 9123599527592529265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_55
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 171
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811b1b8511407df50800000000000000
+      internalID: 6905993026144940312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_56
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 53
+        width: 119
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48878feb1926e9d60800000000000000
+      internalID: 7898859174568163460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_57
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 172
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82607a271dcbc6e40800000000000000
+      internalID: 5651099240200865320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_58
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 53
+        width: 119
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b7ef4e0e67ea69e0800000000000000
+      internalID: -1627233855468476494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_59
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 173
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 470c32785dccc0cd0800000000000000
+      internalID: -2590470468177510284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_60
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 53
+        width: 119
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14314663884d08aa0800000000000000
+      internalID: -6160690608749669567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_61
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 173
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d047e7fd25ce2c0800000000000000
+      internalID: -4401051615995097744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_62
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 53
+        width: 119
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af22510e0b0dfd10800000000000000
+      internalID: 2160895550987317153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-idle_63
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 173
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e848328ba570b3c0800000000000000
+      internalID: -4345844260927944473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dc80d17064b88124da01ff4535b83da5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":1,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      globulo rojo-idle_0: -7016674026911150628
+      globulo rojo-idle_1: 9182518257622007790
+      globulo rojo-idle_10: -6238584085907229278
+      globulo rojo-idle_11: 8415958381478063700
+      globulo rojo-idle_12: -7995043893753377411
+      globulo rojo-idle_13: 5074816726750543361
+      globulo rojo-idle_14: 7979002281025756529
+      globulo rojo-idle_15: -1684733408141154080
+      globulo rojo-idle_16: -4079693764160029740
+      globulo rojo-idle_17: -4381697744263891517
+      globulo rojo-idle_18: -2853254410180054445
+      globulo rojo-idle_19: -32366699220081618
+      globulo rojo-idle_2: -5154889337725671686
+      globulo rojo-idle_20: 8628862717863596557
+      globulo rojo-idle_21: 1651330594574613682
+      globulo rojo-idle_22: -5538594159631910027
+      globulo rojo-idle_23: 3047862853378125304
+      globulo rojo-idle_24: -1164701440361656065
+      globulo rojo-idle_25: -2239633529734125652
+      globulo rojo-idle_26: 795915954205744396
+      globulo rojo-idle_27: -2895726645290137020
+      globulo rojo-idle_28: -3194166419546275246
+      globulo rojo-idle_29: 2390326162182550435
+      globulo rojo-idle_3: 1024976971055856609
+      globulo rojo-idle_30: -5868513055989645617
+      globulo rojo-idle_31: 7276218687896191607
+      globulo rojo-idle_32: 1159396741781492133
+      globulo rojo-idle_33: -1017777473319323909
+      globulo rojo-idle_34: 2813427101837200992
+      globulo rojo-idle_35: -1155882401904064423
+      globulo rojo-idle_36: 3199934314368545954
+      globulo rojo-idle_37: 8443867079459315187
+      globulo rojo-idle_38: 1291257293333495019
+      globulo rojo-idle_39: 1669187503894547173
+      globulo rojo-idle_4: -3568041119081759159
+      globulo rojo-idle_40: -14984504331901133
+      globulo rojo-idle_41: -5979166907633696513
+      globulo rojo-idle_42: 4705610616238439073
+      globulo rojo-idle_43: 3591396281042885653
+      globulo rojo-idle_44: 6318607210709406833
+      globulo rojo-idle_45: -3922831975027850654
+      globulo rojo-idle_46: -2771200845315396900
+      globulo rojo-idle_47: 3406077773942050042
+      globulo rojo-idle_48: -6460535146932523362
+      globulo rojo-idle_49: -455350010872750683
+      globulo rojo-idle_5: -7765247855490268824
+      globulo rojo-idle_50: 2950702897391718334
+      globulo rojo-idle_51: -1392308532309680146
+      globulo rojo-idle_52: -6761325804638732283
+      globulo rojo-idle_53: -1573335234797620333
+      globulo rojo-idle_54: 9123599527592529265
+      globulo rojo-idle_55: 6905993026144940312
+      globulo rojo-idle_56: 7898859174568163460
+      globulo rojo-idle_57: 5651099240200865320
+      globulo rojo-idle_58: -1627233855468476494
+      globulo rojo-idle_59: -2590470468177510284
+      globulo rojo-idle_6: -398579747919512931
+      globulo rojo-idle_60: -6160690608749669567
+      globulo rojo-idle_61: -4401051615995097744
+      globulo rojo-idle_62: 2160895550987317153
+      globulo rojo-idle_63: -4345844260927944473
+      globulo rojo-idle_7: -8340970751506798219
+      globulo rojo-idle_8: -913448574354670570
+      globulo rojo-idle_9: 3549411047426926879
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

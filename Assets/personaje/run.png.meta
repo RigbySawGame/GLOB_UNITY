@@ -1,0 +1,1640 @@
+fileFormatVersion: 2
+guid: e0d89762f5d86924197b415294225a5e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7484011104075411608
+    second: globulo rojo-run_0
+  - first:
+      213: -600107674345530822
+    second: globulo rojo-run_1
+  - first:
+      213: -6243075494528105906
+    second: globulo rojo-run_2
+  - first:
+      213: -3205777867613941498
+    second: globulo rojo-run_3
+  - first:
+      213: -1004715011768694753
+    second: globulo rojo-run_4
+  - first:
+      213: -2690827723453426509
+    second: globulo rojo-run_5
+  - first:
+      213: 2587913529715310134
+    second: globulo rojo-run_6
+  - first:
+      213: -7948927161789016574
+    second: globulo rojo-run_7
+  - first:
+      213: 2985418566035422678
+    second: globulo rojo-run_8
+  - first:
+      213: 420405067522853997
+    second: globulo rojo-run_9
+  - first:
+      213: -1878602684730803665
+    second: globulo rojo-run_10
+  - first:
+      213: -3324453742894570676
+    second: globulo rojo-run_11
+  - first:
+      213: -8787196747071371206
+    second: globulo rojo-run_12
+  - first:
+      213: 6579610154473841627
+    second: globulo rojo-run_13
+  - first:
+      213: 611223394857351322
+    second: globulo rojo-run_14
+  - first:
+      213: 6033943587049656023
+    second: globulo rojo-run_15
+  - first:
+      213: -5447375926108499580
+    second: globulo rojo-run_16
+  - first:
+      213: 4166709455944405980
+    second: globulo rojo-run_17
+  - first:
+      213: -1832628682038156469
+    second: globulo rojo-run_18
+  - first:
+      213: 5662314616639462693
+    second: globulo rojo-run_19
+  - first:
+      213: -801868009812093074
+    second: globulo rojo-run_20
+  - first:
+      213: 5394521436005175699
+    second: globulo rojo-run_21
+  - first:
+      213: 7366599970308678017
+    second: globulo rojo-run_22
+  - first:
+      213: -2644445268178914703
+    second: globulo rojo-run_23
+  - first:
+      213: -4612641081978583806
+    second: globulo rojo-run_24
+  - first:
+      213: 5711394593611598695
+    second: globulo rojo-run_25
+  - first:
+      213: -3538013078132098191
+    second: globulo rojo-run_26
+  - first:
+      213: -9097178440385887902
+    second: globulo rojo-run_27
+  - first:
+      213: 7277195210259596739
+    second: globulo rojo-run_28
+  - first:
+      213: 2032361913702431086
+    second: globulo rojo-run_29
+  - first:
+      213: 4287670231876401470
+    second: globulo rojo-run_30
+  - first:
+      213: 4027461796824457778
+    second: globulo rojo-run_31
+  - first:
+      213: 999476972891422487
+    second: globulo rojo-run_32
+  - first:
+      213: 9018871158642119280
+    second: globulo rojo-run_33
+  - first:
+      213: -1318350240380873709
+    second: globulo rojo-run_34
+  - first:
+      213: 297506187669887240
+    second: globulo rojo-run_35
+  - first:
+      213: -4312006420156080303
+    second: globulo rojo-run_36
+  - first:
+      213: -1225742878436579980
+    second: globulo rojo-run_37
+  - first:
+      213: 4761264353563227324
+    second: globulo rojo-run_38
+  - first:
+      213: -7838659927895702652
+    second: globulo rojo-run_39
+  - first:
+      213: -6205142469295896108
+    second: globulo rojo-run_40
+  - first:
+      213: 2286675655498536311
+    second: globulo rojo-run_41
+  - first:
+      213: -390704428021822093
+    second: globulo rojo-run_42
+  - first:
+      213: -1206894501496627735
+    second: globulo rojo-run_43
+  - first:
+      213: 5740987484431321248
+    second: globulo rojo-run_44
+  - first:
+      213: 4341333268920135435
+    second: globulo rojo-run_45
+  - first:
+      213: -5746335623058314398
+    second: globulo rojo-run_46
+  - first:
+      213: -4872870540610755872
+    second: globulo rojo-run_47
+  - first:
+      213: 2944895800375620370
+    second: globulo rojo-run_48
+  - first:
+      213: 5309888278886677914
+    second: globulo rojo-run_49
+  - first:
+      213: 4527443808636325706
+    second: globulo rojo-run_50
+  - first:
+      213: 4222386492398705954
+    second: globulo rojo-run_51
+  - first:
+      213: 4260242251394854451
+    second: globulo rojo-run_52
+  - first:
+      213: -1653514843365199748
+    second: globulo rojo-run_53
+  - first:
+      213: 4950253724962193838
+    second: globulo rojo-run_54
+  - first:
+      213: -2811692192499733372
+    second: globulo rojo-run_55
+  - first:
+      213: 4477280263237890369
+    second: globulo rojo-run_56
+  - first:
+      213: -5033297845271578595
+    second: globulo rojo-run_57
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 80
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: globulo rojo-run_0
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1079
+        width: 144
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8907e79727c8cd760800000000000000
+      internalID: 7484011104075411608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_1
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1213
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a16abef3dfba7f0800000000000000
+      internalID: -600107674345530822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_2
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 1075
+        width: 143
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42c4ba3ae32c59a0800000000000000
+      internalID: -6243075494528105906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_3
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 1213
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 601df0ca30ac283d0800000000000000
+      internalID: -3205777867613941498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_4
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1068
+        width: 136
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18460f15098e02f0800000000000000
+      internalID: -1004715011768694753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_5
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 1213
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b419cf217248aad0800000000000000
+      internalID: -2690827723453426509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_6
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 1065
+        width: 108
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ebb18d4ad1ae320800000000000000
+      internalID: 2587913529715310134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_7
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 1212
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2069c109cdcbfa190800000000000000
+      internalID: -7948927161789016574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_8
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 1211
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddb56e4e565e6920800000000000000
+      internalID: 2985418566035422678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_9
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 1067
+        width: 105
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c49777e2495d500800000000000000
+      internalID: 420405067522853997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_10
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 1190
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a768ebfccdde5e0800000000000000
+      internalID: -1878602684730803665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_11
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 1191
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c432d8e3fea2dd1d0800000000000000
+      internalID: -3324453742894570676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_12
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 820
+        width: 130
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38c7577d1b9d0680800000000000000
+      internalID: -8787196747071371206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_13
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 955
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd367f143987f4b50800000000000000
+      internalID: 6579610154473841627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_14
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 825
+        width: 135
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9871e070708b7800800000000000000
+      internalID: 611223394857351322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_15
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 954
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de47d429bfdcb350800000000000000
+      internalID: 6033943587049656023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_16
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 818
+        width: 138
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 481d946e4780764b0800000000000000
+      internalID: -5447375926108499580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_17
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 955
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3d3db8c2023d930800000000000000
+      internalID: 4166709455944405980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_18
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 810
+        width: 117
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b436ce16ce13196e0800000000000000
+      internalID: -1832628682038156469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_19
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 955
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d1c43c425949e40800000000000000
+      internalID: 5662314616639462693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_20
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 810
+        width: 95
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6796662b413fd4f0800000000000000
+      internalID: -801868009812093074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_21
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 956
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39191562aa03dda40800000000000000
+      internalID: 5394521436005175699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_22
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 935
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181e6a0a4ab6b3660800000000000000
+      internalID: 7366599970308678017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_23
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 934
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172bb3a1a0b0d4bd0800000000000000
+      internalID: -2644445268178914703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_24
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 558
+        width: 122
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2050b40ff5b9cffb0800000000000000
+      internalID: -4612641081978583806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_25
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 701
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b4e446f13f24f40800000000000000
+      internalID: 5711394593611598695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_26
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 567
+        width: 139
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17bff33c9d376eec0800000000000000
+      internalID: -3538013078132098191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_27
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 701
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261057a486450c180800000000000000
+      internalID: -9097178440385887902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_28
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 567
+        width: 145
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c582bccc7acdf460800000000000000
+      internalID: 7277195210259596739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_29
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 701
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6934418466643c10800000000000000
+      internalID: 2032361913702431086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_30
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 561
+        width: 143
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39720ddb5dd08b30800000000000000
+      internalID: 4287670231876401470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_31
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 702
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232ad227a2b64e730800000000000000
+      internalID: 4027461796824457778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_32
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 554
+        width: 133
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f306ae20bdedd00800000000000000
+      internalID: 999476972891422487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_33
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 701
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07211e5e887792d70800000000000000
+      internalID: 9018871158642119280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_34
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 297
+        width: 101
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3141c88f07744bde0800000000000000
+      internalID: -1318350240380873709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_35
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 445
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8095b8a2d44f02400800000000000000
+      internalID: 297506187669887240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_36
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 300
+        width: 112
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f9461c10da824c0800000000000000
+      internalID: -4312006420156080303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_37
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 444
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 475a2d8a8594dfee0800000000000000
+      internalID: -1225742878436579980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_38
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 310
+        width: 131
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4bddb04b8631240800000000000000
+      internalID: 4761264353563227324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_39
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 443
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48300ba935c773390800000000000000
+      internalID: -7838659927895702652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_40
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 313
+        width: 136
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d98de8ecc7e2e9a0800000000000000
+      internalID: -6205142469295896108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_41
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 443
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7751682b467ebbf10800000000000000
+      internalID: 2286675655498536311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_42
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 305
+        width: 134
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d469b8460f39af0800000000000000
+      internalID: -390704428021822093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_43
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 443
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eddbe468df304fe0800000000000000
+      internalID: -1206894501496627735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_44
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 422
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a80e7533b51caf40800000000000000
+      internalID: 5740987484431321248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_45
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 422
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0fe1915b938f3c30800000000000000
+      internalID: 4341333268920135435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_46
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 42
+        width: 109
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26baf6b323ae040b0800000000000000
+      internalID: -5746335623058314398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_47
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 187
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e22e669f06106cb0800000000000000
+      internalID: -4872870540610755872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_48
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 42
+        width: 97
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213bde1b02f5ed820800000000000000
+      internalID: 2944895800375620370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_49
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 187
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9dfc04b14380b940800000000000000
+      internalID: 5309888278886677914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_50
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 48
+        width: 127
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f4f421826b4de30800000000000000
+      internalID: 4527443808636325706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_51
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 187
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d15d7c42ee89a30800000000000000
+      internalID: 4222386492398705954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_52
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 55
+        width: 142
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e208381cb6f1b30800000000000000
+      internalID: 4260242251394854451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_53
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 189
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c70b16ab2098d09e0800000000000000
+      internalID: -1653514843365199748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_54
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 55
+        width: 144
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea10d680985d2b440800000000000000
+      internalID: 4950253724962193838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_55
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 189
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c605019dcdaf8d0800000000000000
+      internalID: -2811692192499733372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_56
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 167
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14179228dae722e30800000000000000
+      internalID: 4477280263237890369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: globulo rojo-run_57
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 166
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1839dbf642262ab0800000000000000
+      internalID: -5033297845271578595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c8246e133388b9441ad2534a2262b777
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":1,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      globulo rojo-run_0: 7484011104075411608
+      globulo rojo-run_1: -600107674345530822
+      globulo rojo-run_10: -1878602684730803665
+      globulo rojo-run_11: -3324453742894570676
+      globulo rojo-run_12: -8787196747071371206
+      globulo rojo-run_13: 6579610154473841627
+      globulo rojo-run_14: 611223394857351322
+      globulo rojo-run_15: 6033943587049656023
+      globulo rojo-run_16: -5447375926108499580
+      globulo rojo-run_17: 4166709455944405980
+      globulo rojo-run_18: -1832628682038156469
+      globulo rojo-run_19: 5662314616639462693
+      globulo rojo-run_2: -6243075494528105906
+      globulo rojo-run_20: -801868009812093074
+      globulo rojo-run_21: 5394521436005175699
+      globulo rojo-run_22: 7366599970308678017
+      globulo rojo-run_23: -2644445268178914703
+      globulo rojo-run_24: -4612641081978583806
+      globulo rojo-run_25: 5711394593611598695
+      globulo rojo-run_26: -3538013078132098191
+      globulo rojo-run_27: -9097178440385887902
+      globulo rojo-run_28: 7277195210259596739
+      globulo rojo-run_29: 2032361913702431086
+      globulo rojo-run_3: -3205777867613941498
+      globulo rojo-run_30: 4287670231876401470
+      globulo rojo-run_31: 4027461796824457778
+      globulo rojo-run_32: 999476972891422487
+      globulo rojo-run_33: 9018871158642119280
+      globulo rojo-run_34: -1318350240380873709
+      globulo rojo-run_35: 297506187669887240
+      globulo rojo-run_36: -4312006420156080303
+      globulo rojo-run_37: -1225742878436579980
+      globulo rojo-run_38: 4761264353563227324
+      globulo rojo-run_39: -7838659927895702652
+      globulo rojo-run_4: -1004715011768694753
+      globulo rojo-run_40: -6205142469295896108
+      globulo rojo-run_41: 2286675655498536311
+      globulo rojo-run_42: -390704428021822093
+      globulo rojo-run_43: -1206894501496627735
+      globulo rojo-run_44: 5740987484431321248
+      globulo rojo-run_45: 4341333268920135435
+      globulo rojo-run_46: -5746335623058314398
+      globulo rojo-run_47: -4872870540610755872
+      globulo rojo-run_48: 2944895800375620370
+      globulo rojo-run_49: 5309888278886677914
+      globulo rojo-run_5: -2690827723453426509
+      globulo rojo-run_50: 4527443808636325706
+      globulo rojo-run_51: 4222386492398705954
+      globulo rojo-run_52: 4260242251394854451
+      globulo rojo-run_53: -1653514843365199748
+      globulo rojo-run_54: 4950253724962193838
+      globulo rojo-run_55: -2811692192499733372
+      globulo rojo-run_56: 4477280263237890369
+      globulo rojo-run_57: -5033297845271578595
+      globulo rojo-run_6: 2587913529715310134
+      globulo rojo-run_7: -7948927161789016574
+      globulo rojo-run_8: 2985418566035422678
+      globulo rojo-run_9: 420405067522853997
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
